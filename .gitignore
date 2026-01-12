@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Model files (Large files)
+whisper/
+*.bin
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Audio files (Ignore local test files)
+*.wav
+*.mp3
+*.m4a
